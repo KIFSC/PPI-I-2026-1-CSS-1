@@ -1,0 +1,13 @@
+Regra CSS : 
+
+É uma declaração que segue uma sintexe própria , composta por 2 parte sendo elas : 
+
+Seletor : Como o nome já diz , seleciona qual elemento a regra irá ser aplicada 
+
+Declaração: Define qual será a aparência do elemento selecionado
+
+Exemplo: 
+
+h1{
+   border : 1px solid black;
+}

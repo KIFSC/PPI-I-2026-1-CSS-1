@@ -1,0 +1,41 @@
+Como incluir CSS no HTML
+
+Existem três formas de isso acontecer:
+
+1 - dentro da tag : Através do atributo style , é possível adicionar uma regra de stylo na própria tag 
+
+Exemplo : 
+
+<p style="padding: 12px;"></p>
+
+
+2 - Tag Style : A tag style geralmente vai dentro da tag head e através dela você pode adicionar regras de estilo para varios elementos html ao mesmo tempo dentro do próprio documento html 
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+    <p style="padding: 12px;"></p>
+    </style>
+</head>
+
+3 - Documento de estilo em cascata(CSS): A ultima forma é por  meio de um documento de estilo em casacata ou CSS , ele funciona como a tag style mas só pode ser acessado por meio da tag link , que direciona o documento html para o documento CSS
+
+Exemplo : 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+   <link rel="stylesheet" href="style.css">
+
+</head>
+

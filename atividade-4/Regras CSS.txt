@@ -1,0 +1,22 @@
+RESPOSTA : 
+
+Regra 1 : 
+
+/*regra 1*/ li{color:red;}
+
+Aonde Afeta : 
+
+<!--item 1--> <li id="lip0">Abacaxi</li>
+
+
+Regra 2 : 
+
+ /*regra 2*/ .churras{color:green;}
+
+Aonde Afeta : 
+
+
+
+
+
+
